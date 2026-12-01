@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSON Values - Aprendendo JSON</title>
+  <link rel="stylesheet" href="Value.css">
+</head>
+<body>
+
+  <header>
+    <h1>Aprendendo JSON</h1>
+    <p>Atividade prática individual</p>
+  </header>
+
+   <nav>
+    <ul>
+      <li><a href="index.html" class="ativo">Home</a></li>
+      <li><a href="Syntax.html">JSON Syntax</a></li>
+      <li><a href="value.html">JSON Values</a></li>
+      <li><a href="Parse.html">JSON Parse</a></li>
+      <li><a href="Stringify.html">JSON Stringify</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <main>
+      <h2>JSON Values</h2>
+      <img src="https://picsum.photos/seed/dados/900/400" alt="Dados e números">
+      <p>Em JSON, o valor de uma chave só pode ser de um dos tipos abaixo:</p>
+
+      <table>
+        <tr>
+          <th>Tipo</th>
+          <th>Exemplo</th>
+        </tr>
+        <tr>
+          <td>String (texto)</td>
+          <td>"Maria"</td>
+        </tr>
+        <tr>
+          <td>Number (número)</td>
+          <td>25 ou 3.14</td>
+        </tr>
+        <tr>
+          <td>Object (objeto)</td>
+          <td>{ "cidade": "Recife" }</td>
+        </tr>
+        <tr>
+          <td>Array (lista)</td>
+          <td>["a", "b", "c"]</td>
+        </tr>
+        <tr>
+          <td>Boolean (verdadeiro/falso)</td>
+          <td>true ou false</td>
+        </tr>
+        <tr>
+          <td>Null (vazio)</td>
+          <td>null</td>
+        </tr>
+      </table>
+
+      <h3>Exemplo com todos os tipos</h3>
+<pre><code>{
+  "nome": "Maria",
+  "idade": 20,
+  "endereco": { "cidade": "Recife" },
+  "cursos": ["HTML", "CSS", "JavaScript"],
+  "ativa": true,
+  "telefone": null
+}</code></pre>
+
+      <p><strong>Importante:</strong> em JSON não são permitidos valores como <code>undefined</code>, funções ou datas. Para datas, usamos texto (string).</p>
+    </main>
+
+    <aside>
+      <h3>Fontes pesquisadas</h3>
+      <ul>
+        <li><a href="https://www.w3schools.com/js/js_json_datatypes.asp" target="_blank">W3Schools - JSON Data Types</a></li>
+        <li><a href="https://www.w3schools.com/js/js_json_intro.asp" target="_blank">W3Schools - JSON Introduction</a></li>
+      </ul>
+      <h3 style="margin-top:15px;">Dica</h3>
+      <p>Textos sempre ficam entre aspas. Números, true, false e null ficam sem aspas.</p>
+    </aside>
+
+  </div>
+
+  <footer>
+    <p>Atividade prática individual - Fonte de pesquisa: W3Schools</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSON Parse - Aprendendo JSON</title>
+  <link rel="stylesheet" href="Parse.css">
+</head>
+<body>
+
+  <header>
+    <h1>Aprendendo JSON</h1>
+    <p>Atividade prática individual</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html" class="ativo">Home</a></li>
+      <li><a href="Syntax.html">JSON Syntax</a></li>
+      <li><a href="value.html">JSON Values</a></li>
+      <li><a href="Parse.html">JSON Parse</a></li>
+      <li><a href="Stringify.html">JSON Stringify</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <main>
+      <h2>JSON Parse</h2>
+      <img src="https://picsum.photos/seed/servidor/900/400" alt="Servidor de dados">
+      <p>Quando recebemos dados de um servidor, eles chegam sempre como <strong>texto</strong> (string). O método <code>JSON.parse()</code> converte esse texto em um <strong>objeto JavaScript</strong>, para que possamos usar os dados.</p>
+
+      <h3>Exemplo</h3>
+<pre><code>const texto = '{"nome":"Maria","idade":20}';
+
+const objeto = JSON.parse(texto);
+
+console.log(objeto.nome);  // Maria
+console.log(objeto.idade); // 20</code></pre>
+
+      <h3>Erro comum</h3>
+      <p>Se o texto não estiver no formato correto de JSON, ocorre um erro (SyntaxError):</p>
+<pre><code>JSON.parse("{ nome: 'Maria' }"); // erro! faltam as aspas duplas</code></pre>
+
+      <h3>Resumo</h3>
+      <p><strong>Texto JSON</strong> &rarr; <code>JSON.parse()</code> &rarr; <strong>Objeto JavaScript</strong></p>
+    </main>
+
+    <aside>
+      <h3>Fontes pesquisadas</h3>
+      <ul>
+        <li><a href="https://www.w3schools.com/js/js_json_parse.asp" target="_blank">W3Schools - JSON.parse()</a></li>
+        <li><a href="https://www.w3schools.com/js/js_json_intro.asp" target="_blank">W3Schools - JSON Introduction</a></li>
+      </ul>
+      <h3 style="margin-top:15px;">Dica</h3>
+      <p>Use try...catch para evitar que o site quebre se o JSON estiver errado.</p>
+    </aside>
+
+  </div>
+
+  <footer>
+    <p>Atividade prática individual - Fonte de pesquisa: W3Schools</p>
+  </footer>
+
+</body>
+</html>

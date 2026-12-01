@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSON Syntax - Aprendendo JSON</title>
+  <link rel="stylesheet" href="Syntax.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Aprendendo JSON</h1>
+    <p>Atividade prática individual</p>
+  </header>
+
+   <nav>
+    <ul>
+      <li><a href="index.html" class="ativo">Home</a></li>
+      <li><a href="Syntax.html">JSON Syntax</a></li>
+      <li><a href="value.html">JSON Values</a></li>
+      <li><a href="Parse.html">JSON Parse</a></li>
+      <li><a href="Stringify.html">JSON Stringify</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <main>
+      <h2>JSON Syntax</h2>
+      <img src="https://picsum.photos/seed/codigo/900/400" alt="Código na tela">
+      <p>A sintaxe do JSON é parecida com a de objetos do JavaScript. Ela segue algumas regras simples:</p>
+      <ul>
+        <li>Os dados ficam em pares <strong>nome/valor</strong>.</li>
+        <li>Os dados são separados por <strong>vírgulas</strong>.</li>
+        <li>As <strong>chaves { }</strong> guardam objetos.</li>
+        <li>Os <strong>colchetes [ ]</strong> guardam arrays (listas).</li>
+      </ul>
+
+      <h3>Nome/valor</h3>
+      <p>O nome (chave) sempre fica entre aspas duplas, seguido de dois pontos e do valor:</p>
+      <pre><code>"nome": "Maria"</code></pre>
+
+      <h3>Objeto JSON</h3>
+      <pre><code>{
+  "nome": "Maria",
+  "idade": 20,
+  "cidade": "São Paulo"
+}</code></pre>
+
+      <h3>Array JSON</h3>
+      <pre><code>{
+  "alunos": [
+    { "nome": "Maria", "idade": 20 },
+    { "nome": "João", "idade": 22 }
+  ]
+}</code></pre>
+
+      <p><strong>Atenção:</strong> em JSON não pode usar aspas simples nem comentários.</p>
+    </main>
+
+    <aside>
+      <h3>Fontes pesquisadas</h3>
+      <ul>
+        <li><a href="https://www.w3schools.com/js/js_json_syntax.asp" target="_blank">W3Schools - JSON Syntax</a></li>
+        <li><a href="https://www.w3schools.com/js/js_json_intro.asp" target="_blank">W3Schools - JSON Introduction</a>
+        </li>
+      </ul>
+      <h3 style="margin-top:15px;">Dica</h3>
+      <p>Sempre use aspas duplas nos nomes das chaves.</p>
+    </aside>
+
+  </div>
+
+  <footer>
+    <p>Atividade prática individual - Fonte de pesquisa: W3Schools</p>
+  </footer>
+
+</body>
+
+</html>

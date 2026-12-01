@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSON Stringify - Aprendendo JSON</title>
+  <link rel="stylesheet" href="Stringify.css">
+</head>
+<body>
+
+  <header>
+    <h1>Aprendendo JSON</h1>
+    <p>Atividade prática individual</p>
+  </header>
+
+ <nav>
+    <ul>
+      <li><a href="index.html" class="ativo">Home</a></li>
+      <li><a href="Syntax.html">JSON Syntax</a></li>
+      <li><a href="value.html">JSON Values</a></li>
+      <li><a href="Parse.html">JSON Parse</a></li>
+      <li><a href="Stringify.html">JSON Stringify</a></li>
+    </ul>
+  </nav>
+  
+  <div class="container">
+
+    <main>
+      <h2>JSON Stringify</h2>
+      <img src="https://picsum.photos/seed/rede/900/400" alt="Envio de dados">
+      <p>Quando queremos enviar dados para um servidor, eles precisam estar em formato de <strong>texto</strong>. O método <code>JSON.stringify()</code> converte um <strong>objeto JavaScript</strong> em uma <strong>string JSON</strong>.</p>
+
+      <h3>Exemplo</h3>
+<pre><code>const pessoa = { nome: "Maria", idade: 20 };
+
+const texto = JSON.stringify(pessoa);
+
+console.log(texto); // {"nome":"Maria","idade":20}</code></pre>
+
+      <h3>Com arrays</h3>
+<pre><code>const frutas = ["maçã", "uva", "pera"];
+
+console.log(JSON.stringify(frutas)); // ["maçã","uva","pera"]</code></pre>
+
+      <h3>Resumo</h3>
+      <p><strong>Objeto JavaScript</strong> &rarr; <code>JSON.stringify()</code> &rarr; <strong>Texto JSON</strong></p>
+      <p>É o contrário do <code>JSON.parse()</code>.</p>
+    </main>
+
+    <aside>
+      <h3>Fontes pesquisadas</h3>
+      <ul>
+        <li><a href="https://www.w3schools.com/js/js_json_stringify.asp" target="_blank">W3Schools - JSON.stringify()</a></li>
+        <li><a href="https://www.w3schools.com/js/js_json_intro.asp" target="_blank">W3Schools - JSON Introduction</a></li>
+      </ul>
+      <h3 style="margin-top:15px;">Dica</h3>
+      <p>Funções e valores undefined não são convertidos pelo stringify.</p>
+    </aside>
+
+  </div>
+
+  <footer>
+    <p>Atividade prática individual - Fonte de pesquisa: W3Schools</p>
+  </footer>
+
+</body>
+</html>
